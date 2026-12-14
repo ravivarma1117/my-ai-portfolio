@@ -1,0 +1,151 @@
+order_id,city,courier,order_date,promised_date,delivered_date,delay_reason
+ORD10001,Kochi,Delhivery,2026-01-29,2026-01-31,2026-01-31,Delivered within SLA
+ORD10002,Mumbai,Blue Dart,2026-05-20,2026-05-22,2026-05-20,No delay
+ORD10003,Kochi,India Post,2026-05-10,2026-05-16,,Customer unavailable
+ORD10004,Hyderabad,India Post,2026-05-20,2026-05-25,2026-05-26,Traffic congestion
+ORD10005,Bengaluru,Delhivery,2026-04-19,2026-04-23,2026-04-23,Route optimized
+ORD10006,Chennai,India Post,2026-04-08,2026-04-10,2026-04-10,Route optimized
+ORD10007,Madurai,DTDC,2026-04-28,2026-05-04,2026-05-08,Traffic congestion
+ORD10008,Delhi,Delhivery,2026-04-03,2026-04-09,2026-04-07,Delivered within SLA
+ORD10009,Hyderabad,DTDC,2026-03-01,2026-03-03,2026-03-04,Hub processing backlog
+ORD10010,Jaipur,Delhivery,2026-04-01,2026-04-04,2026-04-06,Inter-city transit delay
+ORD10011,Delhi,India Post,2026-02-13,2026-02-19,2026-02-18,No delay
+ORD10012,Mumbai,Delhivery,2026-05-23,2026-05-26,2026-05-29,Traffic congestion
+ORD10013,Mumbai,India Post,2026-03-22,2026-03-27,2026-03-27,Route optimized
+ORD10014,Delhi,Blue Dart,2026-05-08,2026-05-13,2026-05-15,Weather disruption
+ORD10015,Ahmedabad,Ecom Express,2026-03-05,2026-03-11,2026-03-13,Vehicle capacity issue
+ORD10016,Bengaluru,Delhivery,2026-04-03,2026-04-06,2026-04-05,No delay
+ORD10017,Ahmedabad,Delhivery,2026-01-29,2026-02-01,2026-02-04,Vehicle capacity issue
+ORD10018,Madurai,Delhivery,2026-04-09,2026-04-14,2026-04-15,Hub processing backlog
+ORD10019,Bengaluru,DTDC,2026-01-30,2026-02-05,2026-02-07,Hub processing backlog
+ORD10020,Delhi,Xpressbees,2026-04-22,2026-04-25,2026-04-29,Inter-city transit delay
+ORD10021,Jaipur,Xpressbees,2026-02-15,2026-02-21,2026-02-24,Hub processing backlog
+ORD10022,Ahmedabad,DTDC,2026-02-20,2026-02-23,2026-02-22,No delay
+ORD10023,Mumbai,Delhivery,2026-05-06,2026-05-08,2026-05-08,Route optimized
+ORD10024,Bengaluru,Xpressbees,2026-03-03,2026-03-09,2026-03-08,No delay
+ORD10025,Delhi,Xpressbees,2026-02-02,2026-02-05,2026-02-09,Weather disruption
+ORD10026,Mumbai,India Post,2026-04-19,2026-04-22,2026-04-24,Inter-city transit delay
+ORD10027,Madurai,Ecom Express,2026-03-21,2026-03-26,2026-03-28,Vehicle capacity issue
+ORD10028,Ahmedabad,Blue Dart,2026-01-31,2026-02-03,2026-02-03,Delivered within SLA
+ORD10029,Chennai,DTDC,2026-01-02,2026-01-04,2026-01-02,No delay
+ORD10030,Madurai,Blue Dart,2026-01-19,2026-01-25,2026-01-27,Weather disruption
+ORD10031,Mumbai,Delhivery,2026-05-27,2026-06-02,2026-06-05,Vehicle capacity issue
+ORD10032,Jaipur,India Post,2026-01-25,2026-01-30,2026-01-30,No delay
+ORD10033,Mumbai,Blue Dart,2026-01-26,2026-01-28,2026-01-28,No delay
+ORD10034,Coimbatore,Blue Dart,2026-02-18,2026-02-24,2026-02-24,Route optimized
+ORD10035,Chennai,India Post,2026-01-20,2026-01-25,2026-01-28,Traffic congestion
+ORD10036,Hyderabad,Ecom Express,2026-05-19,2026-05-21,2026-05-25,Weather disruption
+ORD10037,Hyderabad,Ecom Express,2026-05-05,2026-05-10,2026-05-10,No delay
+ORD10038,Delhi,Ecom Express,2026-01-01,2026-01-06,2026-01-09,Vehicle capacity issue
+ORD10039,Ahmedabad,India Post,2026-05-23,2026-05-28,2026-05-28,No delay
+ORD10040,Madurai,Xpressbees,2026-05-19,2026-05-21,2026-05-19,No delay
+ORD10041,Bengaluru,Xpressbees,2026-02-10,2026-02-12,2026-02-10,Delivered within SLA
+ORD10042,Mumbai,Xpressbees,2026-01-18,2026-01-21,2026-01-25,Address clarification
+ORD10043,Madurai,DTDC,2026-01-11,2026-01-17,2026-01-19,Address clarification
+ORD10044,Kolkata,Blue Dart,2026-03-08,2026-03-11,2026-03-11,Route optimized
+ORD10045,Chennai,Ecom Express,2026-03-18,2026-03-23,2026-03-25,Traffic congestion
+ORD10046,Madurai,DTDC,2026-05-25,2026-05-27,,Customer unavailable
+ORD10047,Delhi,Blue Dart,2026-02-03,2026-02-07,2026-02-10,Hub processing backlog
+ORD10048,Madurai,Delhivery,2026-04-23,2026-04-29,2026-04-30,Inter-city transit delay
+ORD10049,Delhi,Delhivery,2026-05-22,2026-05-26,2026-05-25,Delivered within SLA
+ORD10050,Kochi,DTDC,2026-01-28,2026-02-03,2026-02-03,Delivered within SLA
+ORD10051,Bengaluru,India Post,2026-02-22,2026-02-26,2026-02-26,No delay
+ORD10052,Hyderabad,India Post,2026-04-19,2026-04-23,,Weather disruption
+ORD10053,Madurai,Delhivery,2026-03-09,2026-03-12,2026-03-13,Vehicle capacity issue
+ORD10054,Madurai,Delhivery,2026-01-29,2026-01-31,2026-02-02,Weather disruption
+ORD10055,Delhi,DTDC,2026-04-05,2026-04-11,2026-04-11,No delay
+ORD10056,Pune,Xpressbees,2026-01-11,2026-01-15,2026-01-15,No delay
+ORD10057,Hyderabad,Blue Dart,2026-04-15,2026-04-21,2026-04-25,Weather disruption
+ORD10058,Jaipur,India Post,2026-04-16,2026-04-18,2026-04-22,Vehicle capacity issue
+ORD10059,Chennai,Ecom Express,2026-03-05,2026-03-09,2026-03-11,Vehicle capacity issue
+ORD10060,Mumbai,Blue Dart,2026-02-26,2026-03-01,2026-03-02,Hub processing backlog
+ORD10061,Delhi,DTDC,2026-01-07,2026-01-10,2026-01-10,No delay
+ORD10062,Chennai,Delhivery,2026-05-11,2026-05-16,2026-05-19,Hub processing backlog
+ORD10063,Bengaluru,Xpressbees,2026-03-08,2026-03-11,2026-03-16,Traffic congestion
+ORD10064,Kolkata,Xpressbees,2026-04-22,2026-04-26,2026-04-26,No delay
+ORD10065,Chennai,Xpressbees,2026-02-18,2026-02-22,,Shipment held at hub
+ORD10066,Ahmedabad,DTDC,2026-05-18,2026-05-21,2026-05-19,Route optimized
+ORD10067,Kolkata,India Post,2026-02-01,2026-02-05,2026-02-07,Hub processing backlog
+ORD10068,Jaipur,India Post,2026-03-17,2026-03-23,2026-03-23,No delay
+ORD10069,Delhi,DTDC,2026-02-14,2026-02-20,2026-02-20,No delay
+ORD10070,Coimbatore,Ecom Express,2026-02-23,2026-02-28,2026-03-01,Hub processing backlog
+ORD10071,Hyderabad,India Post,2026-04-24,2026-04-27,2026-04-30,Inter-city transit delay
+ORD10072,Bengaluru,Blue Dart,2026-01-22,2026-01-26,2026-01-28,Hub processing backlog
+ORD10073,Mumbai,Ecom Express,2026-03-21,2026-03-24,2026-03-23,No delay
+ORD10074,Kochi,India Post,2026-01-19,2026-01-24,2026-01-26,Weather disruption
+ORD10075,Bengaluru,Ecom Express,2026-04-09,2026-04-14,2026-04-13,No delay
+ORD10076,Chennai,Xpressbees,2026-02-26,2026-03-01,2026-03-03,Vehicle capacity issue
+ORD10077,Madurai,Xpressbees,2026-03-05,2026-03-07,2026-03-10,Inter-city transit delay
+ORD10078,Kolkata,Xpressbees,2026-03-23,2026-03-28,2026-03-30,Address clarification
+ORD10079,Mumbai,India Post,2026-04-25,2026-04-28,2026-04-29,Hub processing backlog
+ORD10080,Bengaluru,India Post,2026-03-12,2026-03-18,2026-03-18,No delay
+ORD10081,Hyderabad,Blue Dart,2026-03-15,2026-03-18,2026-03-18,No delay
+ORD10082,Kolkata,Ecom Express,2026-03-01,2026-03-06,2026-03-08,Traffic congestion
+ORD10083,Kolkata,Xpressbees,2026-03-26,2026-04-01,2026-03-30,No delay
+ORD10084,Delhi,Ecom Express,2026-01-06,2026-01-12,2026-01-09,Route optimized
+ORD10085,Mumbai,Ecom Express,2026-04-18,2026-04-24,2026-04-25,Address clarification
+ORD10086,Jaipur,India Post,2026-02-26,2026-03-02,2026-02-27,Route optimized
+ORD10087,Madurai,Delhivery,2026-04-14,2026-04-17,2026-04-21,Address clarification
+ORD10088,Hyderabad,Ecom Express,2026-04-11,2026-04-17,2026-04-14,No delay
+ORD10089,Pune,DTDC,2026-02-16,2026-02-18,2026-02-18,No delay
+ORD10090,Bengaluru,Ecom Express,2026-04-08,2026-04-12,2026-04-15,Hub processing backlog
+ORD10091,Mumbai,India Post,2026-01-05,2026-01-11,,Weather disruption
+ORD10092,Chennai,Xpressbees,2026-01-18,2026-01-20,2026-01-24,Weather disruption
+ORD10093,Mumbai,Ecom Express,2026-02-09,2026-02-12,2026-02-14,Address clarification
+ORD10094,Kochi,Delhivery,2026-03-07,2026-03-11,2026-03-12,Inter-city transit delay
+ORD10095,Ahmedabad,India Post,2026-02-11,2026-02-15,2026-02-12,Route optimized
+ORD10096,Bengaluru,India Post,2026-04-07,2026-04-12,2026-04-12,Delivered within SLA
+ORD10097,Chennai,DTDC,2026-03-19,2026-03-25,2026-03-28,Address clarification
+ORD10098,Chennai,Ecom Express,2026-05-17,2026-05-22,2026-05-20,Route optimized
+ORD10099,Kochi,Blue Dart,2026-05-06,2026-05-08,2026-05-08,No delay
+ORD10100,Ahmedabad,Xpressbees,2026-04-22,2026-04-25,2026-04-30,Hub processing backlog
+ORD10101,Pune,Blue Dart,2026-05-04,2026-05-09,2026-05-11,Hub processing backlog
+ORD10102,Ahmedabad,Xpressbees,2026-01-23,2026-01-27,2026-01-27,No delay
+ORD10103,Hyderabad,Ecom Express,2026-04-08,2026-04-12,,Weather disruption
+ORD10104,Madurai,Delhivery,2026-02-24,2026-02-28,2026-02-28,Route optimized
+ORD10105,Madurai,Blue Dart,2026-05-13,2026-05-16,2026-05-18,Vehicle capacity issue
+ORD10106,Mumbai,Ecom Express,2026-05-02,2026-05-07,2026-05-04,Route optimized
+ORD10107,Kolkata,India Post,2026-03-04,2026-03-08,2026-03-08,Route optimized
+ORD10108,Delhi,Blue Dart,2026-05-21,2026-05-25,2026-05-26,Hub processing backlog
+ORD10109,Hyderabad,Blue Dart,2026-01-31,2026-02-03,2026-02-05,Inter-city transit delay
+ORD10110,Ahmedabad,DTDC,2026-02-25,2026-03-02,2026-03-03,Address clarification
+ORD10111,Chennai,India Post,2026-01-26,2026-01-29,2026-01-29,Route optimized
+ORD10112,Delhi,India Post,2026-05-17,2026-05-20,2026-05-25,Address clarification
+ORD10113,Coimbatore,Ecom Express,2026-02-02,2026-02-07,2026-02-04,Route optimized
+ORD10114,Bengaluru,Delhivery,2026-04-23,2026-04-27,2026-04-25,No delay
+ORD10115,Hyderabad,Blue Dart,2026-04-13,2026-04-18,,Address verification pending
+ORD10116,Ahmedabad,Xpressbees,2026-05-25,2026-05-29,2026-05-29,No delay
+ORD10117,Ahmedabad,Ecom Express,2026-02-27,2026-03-05,2026-03-09,Hub processing backlog
+ORD10118,Bengaluru,Blue Dart,2026-03-20,2026-03-26,2026-03-27,Inter-city transit delay
+ORD10119,Madurai,Delhivery,2026-02-24,2026-02-28,2026-02-27,Delivered within SLA
+ORD10120,Delhi,Delhivery,2026-02-10,2026-02-12,2026-02-14,Vehicle capacity issue
+ORD10121,Bengaluru,India Post,2026-03-01,2026-03-05,2026-03-07,Vehicle capacity issue
+ORD10122,Mumbai,Ecom Express,2026-03-01,2026-03-05,2026-03-06,Inter-city transit delay
+ORD10123,Hyderabad,Delhivery,2026-01-30,2026-02-05,2026-02-04,Route optimized
+ORD10124,Delhi,Ecom Express,2026-01-16,2026-01-19,2026-01-20,Address clarification
+ORD10125,Madurai,Xpressbees,2026-02-01,2026-02-06,2026-02-08,Hub processing backlog
+ORD10126,Kochi,DTDC,2026-05-07,2026-05-12,2026-05-10,No delay
+ORD10127,Ahmedabad,Delhivery,2026-03-06,2026-03-08,2026-03-13,Address clarification
+ORD10128,Coimbatore,Xpressbees,2026-03-10,2026-03-16,,Customer unavailable
+ORD10129,Coimbatore,Delhivery,2026-04-24,2026-04-28,2026-04-29,Inter-city transit delay
+ORD10130,Hyderabad,DTDC,2026-05-01,2026-05-05,2026-05-05,No delay
+ORD10131,Chennai,Ecom Express,2026-04-16,2026-04-21,2026-04-25,Address clarification
+ORD10132,Madurai,Delhivery,2026-01-23,2026-01-27,2026-01-26,No delay
+ORD10133,Ahmedabad,Ecom Express,2026-05-19,2026-05-24,2026-05-24,Route optimized
+ORD10134,Coimbatore,India Post,2026-04-24,2026-04-26,2026-04-27,Hub processing backlog
+ORD10135,Mumbai,India Post,2026-05-05,2026-05-07,,Delivery attempt pending
+ORD10136,Mumbai,Delhivery,2026-02-10,2026-02-14,2026-02-15,Traffic congestion
+ORD10137,Madurai,India Post,2026-04-29,2026-05-01,2026-04-30,Route optimized
+ORD10138,Coimbatore,Xpressbees,2026-03-11,2026-03-16,2026-03-21,Weather disruption
+ORD10139,Hyderabad,Delhivery,2026-02-07,2026-02-12,2026-02-13,Inter-city transit delay
+ORD10140,Chennai,DTDC,2026-03-12,2026-03-17,2026-03-20,Hub processing backlog
+ORD10141,Coimbatore,Xpressbees,2026-03-18,2026-03-24,2026-03-26,Weather disruption
+ORD10142,Coimbatore,DTDC,2026-05-04,2026-05-08,2026-05-10,Vehicle capacity issue
+ORD10143,Chennai,DTDC,2026-02-18,2026-02-21,2026-02-21,No delay
+ORD10144,Hyderabad,Ecom Express,2026-05-02,2026-05-07,2026-05-09,Inter-city transit delay
+ORD10145,Coimbatore,Delhivery,2026-01-10,2026-01-13,2026-01-14,Traffic congestion
+ORD10146,Kolkata,India Post,2026-05-15,2026-05-20,,Customer unavailable
+ORD10147,Ahmedabad,India Post,2026-02-09,2026-02-11,2026-02-16,Hub processing backlog
+ORD10148,Kolkata,DTDC,2026-04-12,2026-04-14,2026-04-17,Address clarification
+ORD10149,Mumbai,India Post,2026-05-05,2026-05-11,,Address verification pending
+ORD10150,Jaipur,India Post,2026-03-15,2026-03-18,2026-03-18,No delay
