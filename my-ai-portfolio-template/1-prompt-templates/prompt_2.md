@@ -1,4 +1,4 @@
-# Prompt 01: <short title>
+# Prompt 02: <short title>
 
 **Task:** what I wanted the AI to do
 
