@@ -1,0 +1,7 @@
+Rewrite this internal delivery note as a polite, apologetic customer update.
+Maximum 60 words. Do not blame the customer, expose internal processes,
+invent a delivery date, or guarantee a delivery time.
+Order ID: {order_id}
+Delay days: {delay_days}
+Internal note: {internal_note}
+Return only the customer-facing message.

@@ -1,0 +1,6 @@
+Classify every internal delivery note into exactly one of these buckets:
+{buckets}
+Return ONLY valid JSON in this format:
+{{"classifications":[{{"reason":"original note","bucket":"allowed bucket"}}]}}
+Preserve each reason exactly. Do not add explanations.
+Notes: {reasons}
