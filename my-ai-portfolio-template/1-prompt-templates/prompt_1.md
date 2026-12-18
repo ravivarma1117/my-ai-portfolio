@@ -1,38 +1,37 @@
-# Prompt 01: <short title>
+# Prompt 01: Structure
 
-**Task:** what I wanted the AI to do
+**Task:** Text Generation
 
 ## Weak prompt (before)
 ```
-paste the original prompt here
+Explain Photosynthesis
 ```
 
 ## Improved prompt (after)
 ```
-ROLE:
-TASK:
-CONTEXT:
-INSTRUCTIONS / CONSTRAINTS:
-FORMAT / AUDIENCE / TONE:
+ROLE: You are a Biology Teacher
+TASK: Explain Photosynthesis to a class 8 student
+CONTEXT: Preparation for Exam
+INSTRUCTIONS: in 5 bullet points, under 100 words, with 1 real life example
 ```
 
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| ChatGPT | before | 4 | 3 | 1 | 4 |
+| ChatGPT | after | 5 | 4 | 4 | 5 |
+| Gemini | before | 4 | 1 | 1 | 3 |
+| Gemini | after | 5 | 5 | 4 | 5 |
+| Claude | before | 4 | 2 | 2 | 4 |
+| Claude | after | 5 | 5 | 4 | 5 |
+| Copilot | before | 4 | 3 | 3 | 3 |
+| Copilot | after | 5 | 4 | 5 | 5 |
 
-## Failure observed
+## Failure observed - title not given
 
-## Change made
+## Change made - changed into short bullet points
 
 ## Result after change
-Improved / No change / Worse
+Improved 
 
-## Honest conclusion
+## Honest conclusion - result came well
