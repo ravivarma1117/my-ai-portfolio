@@ -27,11 +27,14 @@ INSTRUCTIONS: in 5 bullet points, under 100 words, with 1 real life example
 | Copilot | before | 4 | 3 | 3 | 3 |
 | Copilot | after | 5 | 4 | 5 | 5 |
 
-## Failure observed - title not given
+## Failure observed 
+title not given
 
-## Change made - changed into short bullet points
+## Change made 
+changed into short bullet points
 
 ## Result after change
 Improved 
 
-## Honest conclusion - result came well
+## Honest conclusion 
+result came well
