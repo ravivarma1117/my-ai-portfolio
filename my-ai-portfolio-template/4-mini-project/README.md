@@ -5,7 +5,7 @@ customer/courier insights.
 
 ## Live app
 
-Streamlit Community Cloud link: **To be added after deployment**.
+Streamlit Community Cloud link: https://my-ai-portfolio-vqcurfjogjscj6appcpabk.streamlit.app/
 
 ## Run locally
 
