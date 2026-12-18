@@ -1,17 +1,30 @@
 # My AI Portfolio
 
-**Name:** 
-**Course:** Generative AI 
-**Batch / Year:** 
+**Name:** Ravi Varma G  
+**Course:** B-TECH (BIOTECHNOLOGY) Generative AI  
+**Batch / Year:** 2024-2028
 
 ## About me
-Write 2 to 3 lines about yourself.
+
+I am a B.Tech Biotechnology student interested in Artificial Intelligence and emerging technologies. I am passionate about learning how Generative AI can be used to solve real-world problems, improve productivity and support innovation. I enjoy exploring new AI tools and developing my technical skills.
 
 ## Skills I learned
-- 
-- 
+
+- Prompt Engineering
+- Generative AI Fundamentals
+- AI-assisted Coding
+- Code Generation and Debugging
+- Document Summarization
+- AI-powered Research
+- Email and Report Generation
+- Presentation Creation using AI
+- Spreadsheet Analysis
+- Data Interpretation
+- AI Output Verification
+- Critical Thinking and Problem Solving
 
 ## My work
+
 | Day | Folder | What is inside |
 |-----|--------|----------------|
 | 1 | [day1](day1/) | Hallucination log, tool comparison |
